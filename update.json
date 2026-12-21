@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://raw.githubusercontent.com/lijun318567741/nasdaq-etf-app/main/nasdaq-etf-v2.0-debug.apk",
-  "sha256": "533c80e04b940d9162af480b3c80ed933982d9dbe7d5a05460fe54d1c02fc4bc",
-  "notes": "v2.0 大卡小滑切换、成分股扩到20只、盘前/盘中/盘后自动显示"
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://raw.githubusercontent.com/lijun318567741/nasdaq-etf-app/main/nasdaq-etf-v2.1-debug.apk",
+  "sha256": "93c46a392d65abd1dc9d2844d183f2ca827c24a393c435ef9e4ddac46e2789e9",
+  "notes": "v2.1 修复首页大卡滑动无响应、持仓添加便捷化（搜索联想一键加持仓）"
 }
