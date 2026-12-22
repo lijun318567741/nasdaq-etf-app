@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apkUrl": "https://raw.githubusercontent.com/lijun318567741/nasdaq-etf-app/main/nasdaq-etf-v2.3-debug.apk",
-  "sha256": "62b987cf2b53c7e9404bfa780635e2960cf559c17c732337804e23826dd486e0",
-  "notes": "v2.3：去除今日预估功能，首页更简洁；保留溢价曲线、A股大盘、网格助手、K线缩放、自选美股时段。"
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apkUrl": "https://raw.githubusercontent.com/lijun318567741/nasdaq-etf-app/main/nasdaq-etf-v2.4-debug.apk",
+  "sha256": "79f06d01292d3a92dfce5d493ec58559e7704a80cb66330aa851483abd87b3ee",
+  "notes": "v2.4 快速修复：A股假期休市不误标停牌、ETF一览现价常显、模拟盘本金统一3万、小部件行情时间、美股提醒按美东日、移除SPCX误录、签名失败提示、休市降频60秒"
 }
