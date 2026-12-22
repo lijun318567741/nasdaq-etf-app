@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v2.9-debug.apk",
-  "sha256": "35ffd48ba594ac481c2fea79d235f2800d5767ac84c689ac1f48e100227fa6b6",
-  "notes": "v2.9 排序(自选涨幅/一览溢价)+MACD/KDJ副图+均线可选+无网快照+K线落盘缓存"
+  "versionCode": 21,
+  "versionName": "3.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v3.0-debug.apk",
+  "sha256": "43b5601309d873a9115cbdd67f5d2171c17c48b6407e4eb6c53116b779d07c14",
+  "notes": "v3.0 去除桌面小部件；主题跟随系统白天黑夜；分时图固定全天横轴"
 }
