@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v2.8-debug.apk",
-  "sha256": "fdf2dfbc0f34b101b1037ddb9a0eb6baadfde049045c4170ca3792eae3ff7640",
-  "notes": "v2.8 美股代码全覆盖显示；K线备用域名+渐进加载+失败原因"
+  "versionCode": 20,
+  "versionName": "2.9",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v2.9-debug.apk",
+  "sha256": "35ffd48ba594ac481c2fea79d235f2800d5767ac84c689ac1f48e100227fa6b6",
+  "notes": "v2.9 排序(自选涨幅/一览溢价)+MACD/KDJ副图+均线可选+无网快照+K线落盘缓存"
 }
