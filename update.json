@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apkUrl": "https://raw.githubusercontent.com/lijun318567741/nasdaq-etf-app/main/nasdaq-etf-v2.6-debug.apk",
-  "sha256": "83070ed8b162984519a9ac573a78de744618dcd418d60d312c94219d54957613",
-  "notes": "v2.6 修复dispatchDraw崩溃；成分股移入ETF详情；分时同花顺风格；日K成立以来全量+十字线当日数据"
+  "versionCode": 18,
+  "versionName": "2.7",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v2.7-debug.apk",
+  "sha256": "c18e261b6c596e384cafea1b2fdb6509f0dbdf42adf6566ef4f446beecf2deba",
+  "notes": "v2.7 更新多镜像国内直连；日K分段全量修复；ETF一览左滑删除；模拟盘移入我的二级菜单；自选名称+代码"
 }
