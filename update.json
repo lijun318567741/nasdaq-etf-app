@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v2.7-debug.apk",
-  "sha256": "e537ff5052db9c31690052bc04578878115691993864c2a13b8e0f05eb3e0acb",
-  "notes": "v2.7 更新多镜像国内直连；日K分段全量修复；ETF一览左滑删除；模拟盘移入我的二级菜单；自选名称+代码"
+  "versionCode": 19,
+  "versionName": "2.8",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v2.8-debug.apk",
+  "sha256": "fdf2dfbc0f34b101b1037ddb9a0eb6baadfde049045c4170ca3792eae3ff7640",
+  "notes": "v2.8 美股代码全覆盖显示；K线备用域名+渐进加载+失败原因"
 }
