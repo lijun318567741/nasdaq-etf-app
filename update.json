@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v3.0-debug.apk",
-  "sha256": "43b5601309d873a9115cbdd67f5d2171c17c48b6407e4eb6c53116b779d07c14",
-  "notes": "v3.0 去除桌面小部件；主题跟随系统白天黑夜；分时图固定全天横轴"
+  "versionCode": 22,
+  "versionName": "3.1",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v3.1-debug.apk",
+  "sha256": "9bf7d013e2ae6d9161f46c83297a73102642d549556d35f96d7f218ca33259bd",
+  "notes": "v3.1 修复纳指/标普/道指日K只回1根(指数K线代码us.NDX格式)"
 }
