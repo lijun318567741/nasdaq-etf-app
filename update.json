@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v3.1-debug.apk",
-  "sha256": "9bf7d013e2ae6d9161f46c83297a73102642d549556d35f96d7f218ca33259bd",
-  "notes": "v3.1 修复纳指/标普/道指日K只回1根(指数K线代码us.NDX格式)"
+  "versionCode": 23,
+  "versionName": "3.2",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v3.2-debug.apk",
+  "sha256": "0efb8b6e2b12dc5552dd31190d0c24a960f5a70e943dc3d1c8264a3d7c61bea5",
+  "notes": "v3.2 日K默认贴最新不跳动+同花顺式K线(右价格轴/日期刻度/均线图例)"
 }
