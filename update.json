@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v3.2-debug.apk",
-  "sha256": "0efb8b6e2b12dc5552dd31190d0c24a960f5a70e943dc3d1c8264a3d7c61bea5",
-  "notes": "v3.2 日K默认贴最新不跳动+同花顺式K线(右价格轴/日期刻度/均线图例)"
+  "versionCode": 24,
+  "versionName": "3.3",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v3.3-debug.apk",
+  "sha256": "f1a9cc674dfe0ca8924c13478aa13e18b95aa2d998c9552340b3ff66df5286ba",
+  "notes": "v3.3 过滤K线坏数据(纳指最新一根错位)防闪屏不准"
 }
