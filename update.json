@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v3.3-debug.apk",
-  "sha256": "f1a9cc674dfe0ca8924c13478aa13e18b95aa2d998c9552340b3ff66df5286ba",
-  "notes": "v3.3 过滤K线坏数据(纳指最新一根错位)防闪屏不准"
+  "versionCode": 25,
+  "versionName": "3.4",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v3.4-debug.apk",
+  "sha256": "4d42301e8d27a6c478220ba462b407c8aacc66325ec61bf61824ebb8c57737bc",
+  "notes": "v3.4 更新"
 }
