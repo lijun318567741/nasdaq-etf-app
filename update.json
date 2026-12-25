@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "4.2",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v4.2-debug.apk",
-  "sha256": "1b11916acd449e4c18c140eb3581fcc793e3c855130905e6162cc0a977cec346",
-  "notes": "v4.2 更新"
+  "versionCode": 34,
+  "versionName": "4.3",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v4.3-debug.apk",
+  "sha256": "dad6f4578a959e2e058dae0b878c9cdc602f494c75826c90de1129f9d2d0e1d9",
+  "notes": "v4.3 更新"
 }
