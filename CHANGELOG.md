@@ -2,6 +2,18 @@
 
 每次发版在此追加：版本号、versionCode、日期、改动、验证情况。
 
+## v5.6（versionCode 47）2026-12-30
+- decodeQuotesSnapshot 构造后过 sanitizeQuote 清洗、anomaly 第19字段恢复（旧快照兼容）、parseKlineJson 死条件删除、错误日志单测补 CRLF/封顶。
+- 验证：500 项 JVM 测试全过；未真机验证。
+
+## v5.5（versionCode 46）2026-12-30
+- parseMinuteJson 成交量捕获组修复（此前恒为0，均价线/成交量副图退化）、对比弹窗 showDialog 统一管理、三 View onDetachedFromWindow 清理长按回调、NAME_MAP 重复键清理、K线 plot 常量统一。
+- 验证：496 项测试全过；未真机验证。
+
+## v5.4（versionCode 45）2026-12-30
+- Updater 线程池上限8、清单 versionCode/sha256 校验、下载写 .part 校验通过再改名、文件名清理、超限明确报错；Alerts 状态码校验、去重 commit 落盘、网格买卖显式参数。
+- 验证：495 项测试全过；未真机验证。
+
 ## v5.3（versionCode 44）2026-12-28
 - 已开盘后手动盘前/盘后过期自动回当前时段，成分股与个股详情数据一致。
 - 验证：495 项 JVM 测试全过；未真机验证（待装机确认成分股与详情一致）。
