@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "5.7",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v5.7-debug.apk",
-  "sha256": "eb8db4e90e07e7726a642ec02ba0fa24afa83aa4a9a11c91af3ac873c8d79a4b",
-  "notes": "v5.7 更新"
+  "versionCode": 49,
+  "versionName": "5.8",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/lijun318567741/nasdaq-etf-app@main/nasdaq-etf-v5.8-debug.apk",
+  "sha256": "cd82a2e08257d8e1ff16386faa1f95e73be6b5e8c6791ef58729ed35dc158cf4",
+  "notes": "v5.8 盘前分时完整线：04:00起真实分钟线+本地全量缓存，杀App重进仍完整"
 }
